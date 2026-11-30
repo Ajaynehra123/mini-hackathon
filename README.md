@@ -24,12 +24,6 @@ On campus, lost items are posted on WhatsApp groups and notice boards. Nothing i
 
 Records are saved in a file called `lostfound.dat`, so they are still there the next time you run the program.
 
-## Sample run
-
-![Program running in the terminal](screenshot.png)
-
-In this run, a found item "Smartphone" is reported from 9th Block. Searching for "phone" returns it, because the search looks for the keyword inside the item name.
-
 ## How to run
 
 You need a C compiler such as GCC.
