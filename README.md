@@ -67,4 +67,3 @@ On Windows PowerShell, run the program with `.\lost_and_found` instead.
 ## Files
 
 - `lost_and_found.c`: the full source code
-- `screenshot.png`: sample run shown above
